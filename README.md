@@ -23,6 +23,12 @@ Data mart en **modelo estrella** sobre la capa Gold de un lakehouse en **Databri
 | Prueba de permisos con el compañero | ✅ Lee las 2 vistas; `INSUFFICIENT_PERMISSIONS` en `fact_trips` y silver |
 | Misma consulta: silver vs. estrella (top 20 pares origen → destino) | ✅ Mismo resultado; estrella **1,67 s** vs. silver **2,46 s** |
 
+**Prueba de permisos con la cuenta del compañero:** lee la vista de consumo, pero no la tabla de hechos.
+
+| ✅ Vista `v_revenue_mensual`: acceso permitido | ❌ Tabla `fact_trips`: `INSUFFICIENT_PERMISSIONS` |
+|---|---|
+| ![El compañero consulta la vista v_revenue_mensual y obtiene resultados](Evidencias/permisos_vista_revenue.png) | ![El compañero consulta fact_trips y recibe INSUFFICIENT_PERMISSIONS](Evidencias/permisos_error_fact.png) |
+
 ---
 
 ## Modelo estrella
