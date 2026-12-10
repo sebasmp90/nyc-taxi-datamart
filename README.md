@@ -1,5 +1,7 @@
 # Data mart dimensional — NYC Taxi (Finanzas TLC)
 
+> **English:** Star-schema data mart on the Gold layer of a Databricks lakehouse (Unity Catalog) built from 123.9 million NYC Yellow Taxi trips: 6 dimensions, a fact table reconciled against the source, PK/FK constraints, consumption views and role-based access for the Finance team.
+
 Data mart en **modelo estrella** sobre la capa Gold de un lakehouse en **Databricks + Unity Catalog**, construido a partir de la capa silver del pipeline NYC Yellow Taxi (ene-2023 → mar-2026, **123,9 millones de viajes**). Responde las preguntas del área de Finanzas de la TLC —ingresos, propinas y recargos por fecha, hora, zona, forma de pago, tarifa y proveedor— sin crear una tabla nueva por cada pregunta y sin darle acceso a silver.
 
 > Curso de Big Data — Maestría en Ciencia de Datos, Universidad Pontificia Bolivariana.
